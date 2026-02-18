@@ -11,3 +11,4 @@ wheels/
 
 # Logging info
 asteroids-game/game_state.jsonl
+asteroids-game/game_events.jsonl
